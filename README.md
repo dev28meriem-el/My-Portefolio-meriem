@@ -50,7 +50,7 @@ Approfondir mes connaissances et découvrir de nouvelles technologies.<br>
 Concevoir des projets innovants et apporter des solutions concrètes.<br>
 Évoluer dans le domaine du développement logiciel et devenir ingénieure en informatique.
 </p>
-
+</hr>
 <p align="center"><i>Apprendre continuellement, progresser à travers chaque projet.</i></p>
 
 <p align="center"><b>Merci pour votre visite ! ♡</b></p>
