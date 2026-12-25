@@ -39,7 +39,7 @@ MySQL · MongoDB · PostgreSQL
 
 <p align="center">
 <b>04 / OUTILS ET ENVIRONNEMENT DE DÉVELOPPEMENT</b><br>
-Git · GitHub · GitLab · Jira · Visual Studio Code
+Git · GitHub · GitLab · Jira 
 </p>
 
 <h2 align="center">MES OBJECTIFS</h2>
